@@ -1,0 +1,26 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Secrets / Environment variables
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# Dependencies & Build outputs (General / Node / Python / Android / Web)
+node_modules/
+dist/
+build/
+out/
+.next/
+__pycache__/
+*.pyc
+venv/
+.venv/
+.gradle/
+local.properties
